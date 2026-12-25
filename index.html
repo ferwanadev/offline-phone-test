@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b3d2e">
+<title>اختبار الهاتف</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font:18px/1.5 system-ui,sans-serif;background:#fff;color:#111}
+header{background:#0b3d2e;color:#fff;padding:16px}
+h1{font-size:22px;margin:0}
+main{padding:16px;max-width:560px;margin:auto}
+.count{text-align:center;font-size:64px;font-weight:700;line-height:1.1}
+.center{text-align:center}
+dl{margin:16px 0;border-top:1px solid #999}
+dl div{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid #999}
+dt,dd{margin:0}
+dd{font-weight:700;text-align:left}
+.ok{color:#0a5c2b}.bad{color:#a40000}
+button{display:block;width:100%;min-height:60px;margin:10px 0;font:700 20px system-ui,sans-serif;border:2px solid #0b3d2e;border-radius:10px;background:#fff;color:#0b3d2e}
+button.main{background:#0b3d2e;color:#fff}
+#msg{min-height:28px;font-weight:700}
+textarea{width:100%;height:220px;font:14px/1.4 monospace;direction:ltr}
+</style>
+</head>
+<body>
+<header><h1>اختبار الهاتف</h1></header>
+<main>
+<p class="center">عدد الديون الوهمية المحفوظة</p>
+<div class="count" id="count">…</div>
+<p class="center" id="msg" role="status"></p>
+<button class="main" id="add">سجّل دين وهمي</button>
+<button id="add100">سجّل 100 دين دفعة واحدة</button>
+<button id="install" hidden>ثبّت التطبيق</button>
+<button id="persist">اطلب التخزين الدائم</button>
+<dl>
+<div><dt>مثبّت كتطبيق</dt><dd id="s-installed">…</dd></div>
+<div><dt>التخزين الدائم</dt><dd id="s-persist">…</dd></div>
+<div><dt>جاهز بدون إنترنت</dt><dd id="s-sw">…</dd></div>
+<div><dt>الإنترنت الآن</dt><dd id="s-net">…</dd></div>
+<div><dt>بانتظار الإرسال</dt><dd id="s-pending">…</dd></div>
+<div><dt>ديون ناقصة</dt><dd id="s-missing">…</dd></div>
+</dl>
+<button id="report">انسخ النتيجة</button>
+<textarea id="out" readonly hidden aria-label="النتيجة"></textarea>
+<p>كل البيانات هنا وهمية، وتبقى على هذا الهاتف فقط.</p>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
